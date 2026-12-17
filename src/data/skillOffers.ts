@@ -1,0 +1,27 @@
+import type { SkillCategory, SkillOffer } from '../types'
+
+export const skillCategories: SkillCategory[] = [
+  'Programming',
+  'Design',
+  'Business',
+  'Academics',
+  'Creative Skills',
+]
+
+export const skillOffers: SkillOffer[] = [
+  { id: 'python-first-steps', title: 'Python: your first projects', mentorId: 'jordan', description: 'Learn core Python through small, useful projects and build confidence reading code.', category: 'Programming', creditsPerSession: 1, availability: 'Available', createdAt: '2026-12-14T10:00:00Z', keywords: ['coding', 'beginner', 'scripts', 'computer science'] },
+  { id: 'react-essentials', title: 'React essentials', mentorId: 'jordan', description: 'Understand components, props, and state while building a simple interactive page.', category: 'Programming', creditsPerSession: 2, availability: 'Limited availability', createdAt: '2026-12-10T14:30:00Z', keywords: ['javascript', 'web development', 'frontend'] },
+  { id: 'data-with-python', title: 'Data analysis with Python', mentorId: 'leo', description: 'Clean a small dataset, explore patterns, and make clear charts with pandas.', category: 'Programming', creditsPerSession: 2, availability: 'Available', createdAt: '2026-12-12T09:00:00Z', keywords: ['pandas', 'data science', 'charts', 'coding'] },
+  { id: 'figma-basics', title: 'Figma for first-time designers', mentorId: 'maya', description: 'Get comfortable with frames, components, and a simple prototype for your idea.', category: 'Design', creditsPerSession: 1, availability: 'Available', createdAt: '2026-12-15T08:00:00Z', keywords: ['ui', 'ux', 'prototype', 'interface'] },
+  { id: 'portfolio-review', title: 'Build a clear design portfolio', mentorId: 'maya', description: 'Organize your projects into a portfolio that explains your process and decisions.', category: 'Design', creditsPerSession: 2, availability: 'Limited availability', createdAt: '2026-12-08T13:00:00Z', keywords: ['case study', 'ux', 'career', 'portfolio'] },
+  { id: 'architecture-3d', title: '3D modeling for studio projects', mentorId: 'priya', description: 'Create a clean, presentable 3D model and learn a practical beginner workflow.', category: 'Design', creditsPerSession: 2, availability: 'Available', createdAt: '2026-12-13T11:00:00Z', keywords: ['architecture', 'modeling', 'visualization'] },
+  { id: 'startup-pitch', title: 'Shape your startup pitch', mentorId: 'ethan', description: 'Clarify the problem, audience, and value behind your idea before you pitch it.', category: 'Business', creditsPerSession: 1, availability: 'Available', createdAt: '2026-12-11T16:00:00Z', keywords: ['entrepreneurship', 'presentation', 'ideas'] },
+  { id: 'public-speaking', title: 'Confident public speaking', mentorId: 'amira', description: 'Practice structuring a short talk, using notes, and speaking with a steady pace.', category: 'Business', creditsPerSession: 2, availability: 'Available', createdAt: '2026-12-09T10:15:00Z', keywords: ['communication', 'presentation', 'speech'] },
+  { id: 'budgeting-basics', title: 'Budgeting for student projects', mentorId: 'ethan', description: 'Map costs, set a simple budget, and plan realistic next steps for a campus project.', category: 'Business', creditsPerSession: 1, availability: 'Limited availability', createdAt: '2026-12-06T12:00:00Z', keywords: ['planning', 'finance', 'project management'] },
+  { id: 'biology-study', title: 'Study smarter for biology', mentorId: 'nina', description: 'Build a weekly study plan using active recall, diagrams, and short review cycles.', category: 'Academics', creditsPerSession: 1, availability: 'Available', createdAt: '2026-12-14T15:30:00Z', keywords: ['study skills', 'science', 'exam prep', 'memory'] },
+  { id: 'statistics-help', title: 'Statistics without the stress', mentorId: 'leo', description: 'Work through probability, distributions, and interpreting results with examples.', category: 'Academics', creditsPerSession: 2, availability: 'Available', createdAt: '2026-12-07T09:30:00Z', keywords: ['math', 'probability', 'data', 'exam prep'] },
+  { id: 'research-writing', title: 'Plan a strong research paper', mentorId: 'amira', description: 'Turn a broad topic into a focused question and organize your sources and outline.', category: 'Academics', creditsPerSession: 1, availability: 'Limited availability', createdAt: '2026-12-05T14:00:00Z', keywords: ['writing', 'essay', 'research', 'citations'] },
+  { id: 'watercolor-starter', title: 'Watercolor for beginners', mentorId: 'sana', description: 'Try color mixing, simple washes, and a few easy techniques in a friendly session.', category: 'Creative Skills', creditsPerSession: 1, availability: 'Available', createdAt: '2026-12-15T07:15:00Z', keywords: ['painting', 'art', 'illustration'] },
+  { id: 'guitar-chords', title: 'Guitar chords and rhythm', mentorId: 'owen', description: 'Learn a handful of beginner chords and practice changing between them in time.', category: 'Creative Skills', creditsPerSession: 2, availability: 'Available', createdAt: '2026-12-03T17:00:00Z', keywords: ['music', 'guitar', 'beginner', 'practice'] },
+  { id: 'digital-illustration', title: 'Digital illustration basics', mentorId: 'sana', description: 'Explore layers, brushes, and shape-based drawing to finish a small digital artwork.', category: 'Creative Skills', creditsPerSession: 2, availability: 'Limited availability', createdAt: '2026-12-12T18:00:00Z', keywords: ['drawing', 'art', 'tablet', 'creative'] },
+]

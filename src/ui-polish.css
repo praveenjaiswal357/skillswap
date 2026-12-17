@@ -1,0 +1,5 @@
+.help-button:disabled{cursor:not-allowed;opacity:.55}
+
+@media(max-width:600px){
+  .mobile-nav button small{min-width:14px;padding:1px 4px;border-radius:10px;background:#edf3df;color:#607843;font-size:7px;line-height:1.2;text-align:center}
+}

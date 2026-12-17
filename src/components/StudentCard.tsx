@@ -1,0 +1,6 @@
+import { ArrowUpRight, Bookmark, Clock3, Star } from 'lucide-react'
+import type { Student } from '../types'
+
+export function StudentCard({ student, saved, onSave }: { student: Student; saved: boolean; onSave: () => void }) {
+  return <article className="student-card"><div className="card-top"><div className={`avatar avatar-${student.color}`}>{student.initials}</div><button className={`save-button ${saved ? 'saved' : ''}`} aria-label={saved ? 'Remove saved student' : 'Save student'} onClick={onSave}><Bookmark size={17} fill={saved ? 'currentColor' : 'none'} /></button></div><h3>{student.name}</h3><p className="student-course">{student.course}</p><div className="rating"><Star size={14} fill="currentColor" /><b>{student.rating.toFixed(1)}</b><span>· {student.sessions} sessions</span></div><div className="skill-pair"><div><span className="skill-label">CAN TEACH</span><span className="skill-name">{student.teaches}</span></div><ArrowUpRight size={16} className="swap-arrow" /><div><span className="skill-label">WANTS TO LEARN</span><span className="skill-name">{student.learns}</span></div></div><div className="skill-rate"><Clock3 size={14} /><span>1 credit / 10 minutes</span></div></article>
+}
